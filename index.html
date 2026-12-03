@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+ 
+   <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0KY0SP0CV0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-0KY0SP0CV0');
+  </script>
+ 
+ 
+ 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monte Royale • Alapan 2A, Imus, Cavite</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      background: #faf8f4;
+      color: #171614;
+    }
+
+    .font-serif-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    @keyframes curtainAutoHide {
+      0% { transform: translateY(0%); opacity: 1; }
+      100% { transform: translateY(-100%); opacity: 0; pointer-events: none; visibility: hidden; }
+    }
+
+    #royaleCurtain {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #0f1f17;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      animation: curtainAutoHide 0.6s cubic-bezier(0.77, 0, 0.175, 1) 0.75s forwards;
+    }
+
+    #royaleCurtain.curtain-up {
+      animation: curtainAutoHide 0.3s ease 0s forwards;
+    }
+
+    /* Smooth Cross-Fade + Slow Zoom for Hero Slides */
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 1.4s ease-in-out;
+      pointer-events: none;
+    }
+    .hero-slide.is-active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .hero-slide img {
+      transform: scale(1.02);
+      transition: transform 8s ease-out;
+    }
+    .hero-slide.is-active img {
+      transform: scale(1.09);
+    }
+
+    .hero-text-fade {
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    .hero-text-fade.is-fading {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    /* Smooth Cross-Fade for House Model & Interior Slides */
+    .model-slide,
+    .gabby-interior-slide,
+    .felicity-interior-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.7s ease-in-out;
+      pointer-events: none;
+    }
+    .model-slide.is-active,
+    .gabby-interior-slide.is-active,
+    .felicity-interior-slide.is-active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Clean Architectural Scroll-Reveal */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200/80 selection:text-emerald-950">
+
+  <!-- THIN SCROLL PROGRESS HAIRLINE -->
+  <div class="fixed top-0 left-0 right-0 h-[2px] z-50 pointer-events-none bg-transparent">
+    <div id="scrollProgress" class="h-full bg-[#e8b959] w-0 transition-all duration-150"></div>
+  </div>
+
+  <!-- MINIMAL LOADING SCREEN -->
+  <div id="royaleCurtain" onclick="this.classList.add('curtain-up')" aria-hidden="true">
+    <div class="px-9 py-6 bg-white shadow-2xl text-center">
+      <img
+        src="https://lh3.googleusercontent.com/d/1rTDpWuiDzYgNQQj8Rq_ikHOar18TjDaP=s0"
+        onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1rTDpWuiDzYgNQQj8Rq_ikHOar18TjDaP&sz=w800';"
+        alt="Monte Royale Logo"
+        class="h-16 sm:h-20 w-auto object-contain mx-auto"
+      />
+      <p class="text-[11px] uppercase tracking-[0.28em] text-[#12261b] font-semibold mt-3.5">
+        Monte Royale • Imus
+      </p>
+    </div>
+  </div>
+
+  <!-- FULL-SCREEN HERO SLIDESHOW (100VH) WITH TRANSPARENT GLASS BRAND BAR -->
+  <section id="top" class="relative h-screen min-h-[700px] w-full overflow-hidden bg-[#0f1f17] text-white">
+
+    <!-- TRANSPARENT FROSTED GLASS BRAND BADGE (NON-STATIONARY) -->
+    <header class="absolute top-0 inset-x-0 z-30 pt-6 sm:pt-9 px-5 sm:px-12">
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <div class="inline-flex items-center gap-3.5 px-5 py-3 bg-white/25 backdrop-blur-md border border-white/30">
+          <div class="bg-white/90 px-2.5 py-1">
+            <img
+              src="https://lh3.googleusercontent.com/d/1rTDpWuiDzYgNQQj8Rq_ikHOar18TjDaP=s0"
+              onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1rTDpWuiDzYgNQQj8Rq_ikHOar18TjDaP&sz=w600';"
+              alt="Monte Royale Logo"
+              class="h-9 sm:h-10 w-auto object-contain"
+            />
+          </div>
+          <div class="border-l border-white/35 pl-3.5">
+            <span class="text-xs uppercase tracking-[0.24em] text-white font-bold block drop-shadow-sm">
+              Monte Royale
+            </span>
+            <span class="text-[11px] text-white/90 block drop-shadow-sm">
+              Advincula Ave., Alapan 2A, Imus
+            </span>
+          </div>
+        </div>
+
+        <span class="hidden md:inline-block text-[11px] uppercase tracking-[0.26em] text-white/90 font-medium drop-shadow-sm">
+          Imus, Cavite &bull; Residential Community
+        </span>
+      </div>
+    </header>
+
+    <!-- HERO CROSS-FADE SLIDES -->
+    <div class="hero-slide is-active">
+      <img
+        src="https://lh3.googleusercontent.com/d/1aYB799mhxjO2RgAPf_d4wwo0KRrSJpXL=s0"
+        onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1aYB799mhxjO2RgAPf_d4wwo0KRrSJpXL&sz=w2400';"
+        alt="Easy mornings at Monte Royale"
+        class="w-full h-full object-cover object-center"
+      />
+    </div>
+    <div class="hero-slide">
+      <img
+        src="https://lh3.googleusercontent.com/d/1uRpUw6NTCHT2KlU_1Xmdf9VSec4wOoqw=s0"
+        onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1uRpUw6NTCHT2KlU_1Xmdf9VSec4wOoqw&sz=w2400';"
+        alt="Kids playing safely at Monte Royale"
+        class="w-full h-full object-cover object-center"
+      />
+    </div>
+    <div class="hero-slide">
+      <img
+        src="https://lh3.googleusercontent.com/d/11Uc_MNy59fbbQ7azy8z_Z__7Xo8zsRpW=s0"
+        onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=11Uc_MNy59fbbQ7azy8z_Z__7Xo8zsRpW&sz=w2400';"
+        alt="Welcoming neighborhood in Alapan 2A"
+        class="w-full h-full object-cover object-center"
+      />
+    </div>
+    <div class="hero-slide">
+      <img
+        src="https://lh3.googleusercontent.com/d/1aM5jqTREdGnXFhe-vu9afLyn8f_B0NAx=s0"
+        onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1aM5jqTREdGnXFhe-vu9afLyn8f_B0NAx&sz=w2400';"
+        alt="Come home to a place that's truly yours"
+        class="w-full h-full object-cover object-center"
+      />
+    </div>
+
+    <div class="absolute inset-0 bg-gradient-to-t from-[#0d1c14]/95 via-[#0d1c14]/35 to-black/30 pointer-events-none"></div>
+
+    <div class="relative z-10 h-full max-w-7xl mx-auto px-5 sm:px-12 pb-14 sm:pb-20 flex flex-col justify-end">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+        <div id="heroCopyBox" class="hero-text-fade lg:col-span-8 space-y-4">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#e8b959] block">
+            Brgy. Alapan 2A, Imus, Cavite
+          </span>
+          <h1 id="heroTitle" class="font-serif-display text-4xl sm:text-6xl lg:text-[4.5rem] font-semibold text-white leading-[1.04]">
+            Mornings feel lighter when your family isn't rushing.
+          </h1>
+          <p id="heroDesc" class="text-base sm:text-xl text-stone-200 font-light leading-relaxed max-w-2xl">
+            Right along Advincula Avenue—minutes from CALAX, schools, and daily essentials so you spend less time in traffic and more time at home.
+          </p>
+        </div>
+
+        <!-- THIN NON-CLICKABLE SLIDE PROGRESS HAIRLINE -->
+        <div class="lg:col-span-4 lg:text-right space-y-2.5">
+          <span id="heroSlideCount" class="text-xs font-semibold uppercase tracking-[0.24em] text-[#e8b959] block">
+            01 / 04 &bull; Easy Mornings
+          </span>
+          <div class="flex items-center gap-2 max-w-xs lg:ml-auto">
+            <span class="hero-bar h-[2px] flex-1 bg-[#e8b959] transition-all duration-500"></span>
+            <span class="hero-bar h-[2px] flex-1 bg-white/25 transition-all duration-500"></span>
+            <span class="hero-bar h-[2px] flex-1 bg-white/25 transition-all duration-500"></span>
+            <span class="hero-bar h-[2px] flex-1 bg-white/25 transition-all duration-500"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: LIFE AROUND THE NEIGHBORHOOD (CRISP SQUARE ARCHITECTURAL FRAMES) -->
+  <section id="community" class="py-24 sm:py-36 bg-[#faf8f4]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-12 space-y-24 sm:space-y-32">
+
+      <!-- SECTION HEADER -->
+      <div class="reveal-up space-y-10 border-b border-stone-300/80 pb-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <div class="lg:col-span-8">
+            <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#163324] block">
+              Life Around The Neighborhood
+            </span>
+            <h2 class="font-serif-display text-4xl sm:text-6xl lg:text-[4.1rem] font-semibold text-[#171614] mt-2 leading-[1.04]">
+              A community built for everyday family life.
+            </h2>
+          </div>
+          <p class="lg:col-span-4 text-sm sm:text-base text-stone-600 font-light leading-relaxed">
+            Designed for families who want a peaceful place to come home to—without giving up easy access to the city.
+          </p>
+        </div>
+
+        <!-- CLEAN TYPOGRAPHIC HIGHLIGHTS -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 pt-2">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-stone-400 block">Location</span>
+            <p class="text-sm sm:text-base font-medium text-stone-900 mt-1">Advincula Ave., Imus</p>
+          </div>
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-stone-400 block">Expressways</span>
+            <p class="text-sm sm:text-base font-medium text-stone-900 mt-1">CALAX &amp; CAVITEX Access</p>
+          </div>
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-stone-400 block">Residences</span>
+            <p class="text-sm sm:text-base font-medium text-stone-900 mt-1">Townhouse &amp; Single-Attached</p>
+          </div>
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-stone-400 block">Community</span>
+            <p class="text-sm sm:text-base font-medium text-stone-900 mt-1">Family-Friendly Neighborhood</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROW 1: CLEAN SQUARE FRAME -->
+      <div class="reveal-up grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div class="lg:col-span-8">
+          <div class="overflow-hidden bg-stone-200">
+            <img
+              src="https://lh3.googleusercontent.com/d/1uRpUw6NTCHT2KlU_1Xmdf9VSec4wOoqw=s0"
+              onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1uRpUw6NTCHT2KlU_1Xmdf9VSec4wOoqw&sz=w2000';"
+              alt="Safe space for kids to play"
+              class="w-full h-[380px] sm:h-[520px] object-cover hover:scale-[1.02] transition-transform duration-700"
+            />
+          </div>
+        </div>
+        <div class="lg:col-span-4 space-y-4">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#9b6d2c]">01 &bull; Outdoors</span>
+          <h3 class="font-serif-display text-3xl sm:text-5xl font-semibold text-[#171614] leading-tight">
+            Safe space for kids to play
+          </h3>
+          <p class="text-base text-stone-600 font-light leading-relaxed">
+            Open streets and community spaces where children can enjoy active afternoons outdoors right inside the neighborhood.
+          </p>
+        </div>
+      </div>
+
+      <!-- ROW 2: CLEAN SQUARE FRAME (REVERSED SPLIT) -->
+      <div class="reveal-up grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div class="lg:col-span-4 order-2 lg:order-1 space-y-4">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#163324]">02 &bull; Community</span>
+          <h3 class="font-serif-display text-3xl sm:text-5xl font-semibold text-[#171614] leading-tight">
+            Warm, welcoming neighbors
+          </h3>
+          <p class="text-base text-stone-600 font-light leading-relaxed">
+            A peaceful residential environment along Advincula Ave. where families feel right at home from day one.
+          </p>
+        </div>
+        <div class="lg:col-span-8 order-1 lg:order-2">
+          <div class="overflow-hidden bg-stone-200">
+            <img
+              src="https://lh3.googleusercontent.com/d/11Uc_MNy59fbbQ7azy8z_Z__7Xo8zsRpW=s0"
+              onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=11Uc_MNy59fbbQ7azy8z_Z__7Xo8zsRpW&sz=w2000';"
+              alt="Warm, welcoming neighbors"
+              class="w-full h-[380px] sm:h-[520px] object-cover hover:scale-[1.02] transition-transform duration-700"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- ROW 3: CLEAN SQUARE FRAME -->
+      <div class="reveal-up grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div class="lg:col-span-8">
+          <div class="overflow-hidden bg-stone-200">
+            <img
+              src="https://lh3.googleusercontent.com/d/1aM5jqTREdGnXFhe-vu9afLyn8f_B0NAx=s0"
+              onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1aM5jqTREdGnXFhe-vu9afLyn8f_B0NAx&sz=w2000';"
+              alt="Peaceful evenings at home"
+              class="w-full h-[380px] sm:h-[520px] object-cover hover:scale-[1.02] transition-transform duration-700"
+            />
+          </div>
+        </div>
+        <div class="lg:col-span-4 space-y-4">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#9b6d2c]">03 &bull; Home</span>
+          <h3 class="font-serif-display text-3xl sm:text-5xl font-semibold text-[#171614] leading-tight">
+            Peaceful evenings at home
+          </h3>
+          <p class="text-base text-stone-600 font-light leading-relaxed">
+            Come home to a place you can truly call your own after a busy workday.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2: HOUSE MODELS -->
+  <section id="models" class="w-full">
+
+    <!-- MODEL 1: THE GABBY -->
+    <article class="w-full py-24 sm:py-36 bg-white border-t border-stone-200">
+      <div class="max-w-7xl mx-auto px-5 sm:px-12 space-y-12 reveal-up">
+
+        <!-- TOP HEADER -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#9b6d2c] block">
+              Model 01 &bull; 2-Storey Townhouse
+            </span>
+            <h2 class="font-serif-display text-4xl sm:text-6xl font-semibold text-[#171614] mt-2 leading-none">
+              The Gabby
+            </h2>
+          </div>
+          <div class="md:text-right">
+            <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Indicative Price Range</span>
+            <span class="font-serif-display text-3xl sm:text-4xl text-[#163324] font-semibold">&#8369;2.5M – &#8369;2.58M</span>
+          </div>
+        </div>
+
+        <!-- SHARP ARCHITECTURAL GALLERY STAGE -->
+        <div class="relative pt-3 pl-3 sm:pt-5 sm:pl-5">
+          <div class="absolute inset-0 right-4 bottom-4 sm:right-6 sm:bottom-6 bg-[#e9e1d0] pointer-events-none"></div>
+          <div class="relative w-full h-[540px] sm:h-[700px] lg:h-[780px] bg-[#f6f2e9] border border-stone-200/80 overflow-hidden" id="gabbySlider">
+            <div class="model-slide is-active flex items-center justify-center p-4 sm:p-8">
+              <img
+                src="https://lh3.googleusercontent.com/d/1ZVTo5Y9sWxRdVtIPTiC-hzN9ozmPC4wY=s0"
+                onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1ZVTo5Y9sWxRdVtIPTiC-hzN9ozmPC4wY&sz=w2000';"
+                alt="The Gabby House Exterior"
+                class="w-full h-full object-contain"
+              />
+              <span class="absolute top-5 left-6 px-3 py-1 bg-white/90 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#0f1f17]">
+                View 01 &mdash; Exterior
+              </span>
+            </div>
+            <div class="model-slide flex items-center justify-center p-4 sm:p-8 bg-[#fbfaf7]">
+              <img
+                src="https://lh3.googleusercontent.com/d/17q7KugmJOBIeXg38aIc3n0ddv4qDXePf=s0"
+                onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=17q7KugmJOBIeXg38aIc3n0ddv4qDXePf&sz=w2000';"
+                alt="The Gabby Floor Plan"
+                class="w-full h-full object-contain"
+              />
+              <span class="absolute top-5 left-6 px-3 py-1 bg-[#f4efe4] text-[11px] font-semibold tracking-[0.2em] uppercase text-[#0f1f17]">
+                View 02 &mdash; Floor Plan
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLEAN TYPOGRAPHIC LEDGER BELOW -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pt-4 border-t border-stone-200">
+          <div class="lg:col-span-5 space-y-3">
+            <p class="text-base text-stone-600 font-light leading-relaxed">
+              Practical 2-storey home with 2 bedrooms, 1 toilet &amp; bath, living, dining, kitchen, and service area. End/corner lots offer wider space up to ~54 sqm.
+            </p>
+            <p class="text-xs text-stone-500 pt-1">
+              <strong class="font-semibold text-stone-800 uppercase tracking-[0.14em]">Spaces:</strong>
+              &nbsp;Living Area &bull; Dining Area &bull; Kitchen &bull; Service Area &bull; 2 Bedrooms &bull; 1 T&amp;B
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-6 lg:pl-8 lg:border-l lg:border-stone-200">
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Floor Area</span>
+              <span class="font-serif-display text-3xl sm:text-4xl font-semibold text-stone-900 mt-1 block">40 sqm</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Min. Lot</span>
+              <span class="font-serif-display text-3xl sm:text-4xl font-semibold text-stone-900 mt-1 block">36 sqm</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Layout</span>
+              <span class="font-serif-display text-2xl sm:text-3xl font-semibold text-stone-900 mt-1.5 block">2 BR &bull; 1 T&amp;B</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Reservation</span>
+              <span class="font-serif-display text-3xl sm:text-4xl font-semibold text-[#163324] mt-1 block">~&#8369;10k</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- MODEL 2: THE FELICITY -->
+    <article class="w-full py-24 sm:py-36 bg-[#0f1f17] text-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-12 space-y-12 reveal-up">
+
+        <!-- TOP HEADER -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#e8b959] block">
+              Model 02 &bull; 2-Storey Single-Attached
+            </span>
+            <h2 class="font-serif-display text-4xl sm:text-6xl font-semibold text-white mt-2 leading-none">
+              The Felicity
+            </h2>
+          </div>
+          <div class="md:text-right">
+            <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Pricing &amp; Terms</span>
+            <span class="font-serif-display text-2xl sm:text-3xl text-[#f5d388] font-medium">Sample Computation Upon Request</span>
+          </div>
+        </div>
+
+        <!-- SHARP ARCHITECTURAL GALLERY STAGE -->
+        <div class="relative pt-3 pr-3 sm:pt-5 sm:pr-5">
+          <div class="absolute inset-0 left-4 bottom-4 sm:left-6 sm:bottom-6 border border-[#e8b959]/35 pointer-events-none"></div>
+          <div class="relative w-full h-[540px] sm:h-[700px] lg:h-[780px] bg-[#162b20] overflow-hidden" id="felicitySlider">
+            <div class="model-slide is-active flex items-center justify-center p-4 sm:p-8">
+              <img
+                src="https://lh3.googleusercontent.com/d/14dCTAFIIFz2rUeCZ67cGf0LcoTnULXSU=s0"
+                onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=14dCTAFIIFz2rUeCZ67cGf0LcoTnULXSU&sz=w2000';"
+                alt="The Felicity House Exterior"
+                class="w-full h-full object-contain"
+              />
+              <span class="absolute top-5 left-6 px-3 py-1 bg-[#0f1f17]/90 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#f6ebd4]">
+                View 01 &mdash; Exterior
+              </span>
+            </div>
+            <div class="model-slide flex items-center justify-center p-4 sm:p-8 bg-white">
+              <img
+                src="https://lh3.googleusercontent.com/d/1kxcY61I9imilrr6Ub0DNUNgBGb3UREJh=s0"
+                onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1kxcY61I9imilrr6Ub0DNUNgBGb3UREJh&sz=w2000';"
+                alt="The Felicity Floor Plan"
+                class="w-full h-full object-contain"
+              />
+              <span class="absolute top-5 left-6 px-3 py-1 bg-[#f4efe4] text-[11px] font-semibold tracking-[0.2em] uppercase text-[#0f1f17]">
+                View 02 &mdash; Floor Plan
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLEAN TYPOGRAPHIC LEDGER BELOW -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pt-4 border-t border-white/15">
+          <div class="lg:col-span-5 space-y-3">
+            <p class="text-base text-stone-300 font-light leading-relaxed">
+              Wider single-attached home with private balcony, carport, 2 bedrooms, 1 toilet &amp; bath, and dedicated laundry/service area.
+            </p>
+            <p class="text-xs text-stone-400 pt-1">
+              <strong class="font-semibold text-[#e8b959] uppercase tracking-[0.14em]">Spaces:</strong>
+              &nbsp;Private Balcony &bull; Carport Provision &bull; Living &amp; Dining &bull; Kitchen &bull; Laundry / Service &bull; 2 Bedrooms
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-6 lg:pl-8 lg:border-l lg:border-white/15">
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Floor Area</span>
+              <span class="font-serif-display text-3xl sm:text-4xl font-semibold text-white mt-1 block">47.25 sqm</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Min. Lot</span>
+              <span class="font-serif-display text-3xl sm:text-4xl font-semibold text-white mt-1 block">66 sqm</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Layout</span>
+              <span class="font-serif-display text-2xl sm:text-3xl font-semibold text-white mt-1.5 block">2 BR &bull; 1 T&amp;B</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-stone-400 block">Upgrade</span>
+              <span class="font-serif-display text-2xl sm:text-3xl font-semibold text-[#e8b959] mt-1.5 block">Balcony + Carport</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- SIDE-BY-SIDE ARCHITECTURAL COMPARISON LEDGER -->
+    <div class="w-full py-20 sm:py-28 bg-[#faf8f4] border-b border-stone-200">
+      <div class="max-w-5xl mx-auto px-5 sm:px-12 reveal-up">
+        <div class="mb-10">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#163324] block">
+            At A Glance
+          </span>
+          <h3 class="font-serif-display text-3xl sm:text-5xl font-semibold text-[#171614] mt-1">
+            Compare Both Homes
+          </h3>
+        </div>
+
+        <div class="divide-y divide-stone-300/80 border-y border-stone-300/80 text-sm sm:text-base">
+          <div class="grid grid-cols-3 py-4 font-semibold text-xs uppercase tracking-[0.2em] text-stone-400">
+            <span>Specification</span>
+            <span class="text-[#171614]">The Gabby</span>
+            <span class="text-[#163324]">The Felicity</span>
+          </div>
+          <div class="grid grid-cols-3 py-4">
+            <span class="text-stone-500">Home Type</span>
+            <span class="font-medium text-stone-900">2-Storey Townhouse</span>
+            <span class="font-medium text-stone-900">2-Storey Single-Attached</span>
+          </div>
+          <div class="grid grid-cols-3 py-4">
+            <span class="text-stone-500">Floor Area</span>
+            <span class="font-medium text-stone-900">40 sqm</span>
+            <span class="font-medium text-stone-900">47.25 sqm</span>
+          </div>
+          <div class="grid grid-cols-3 py-4">
+            <span class="text-stone-500">Minimum Lot Area</span>
+            <span class="font-medium text-stone-900">36 sqm (End/Corner ~54 sqm)</span>
+            <span class="font-medium text-stone-900">66 sqm</span>
+          </div>
+          <div class="grid grid-cols-3 py-4">
+            <span class="text-stone-500">Bedrooms &amp; Bath</span>
+            <span class="font-medium text-stone-900">2 Bedrooms &bull; 1 T&amp;B</span>
+            <span class="font-medium text-stone-900">2 Bedrooms &bull; 1 T&amp;B</span>
+          </div>
+          <div class="grid grid-cols-3 py-4">
+            <span class="text-stone-500">Outdoor Extras</span>
+            <span class="font-medium text-stone-900">Service Area</span>
+            <span class="font-medium text-[#163324]">Private Balcony + Carport</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3A: INTERIOR DESIGN INSPIRATION — THE GABBY -->
+  <section id="interiors-gabby" class="py-24 sm:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-12 space-y-10 reveal-up">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#9b6d2c] block">
+          The Gabby &bull; Interior Design Ideas
+        </span>
+        <h2 class="font-serif-display text-4xl sm:text-6xl font-semibold text-[#171614] mt-2 leading-none">
+          How your spaces can look inside.
+        </h2>
+      </div>
+
+      <!-- FULL-WIDTH SQUARE SLIDESHOW WITH MINIMAL ARROWS -->
+      <div class="relative w-full h-[460px] sm:h-[620px] lg:h-[680px] overflow-hidden bg-stone-900">
+        <!-- gab living.jpg -->
+        <div class="gabby-interior-slide is-active">
+          <img
+            src="https://lh3.googleusercontent.com/d/1HdTe58-IWrVnLeUgirj4dx-ZAGZ--Y_F=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1HdTe58-IWrVnLeUgirj4dx-ZAGZ--Y_F&sz=w2400';"
+            alt="The Gabby Living Room"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- gab dining.jpg -->
+        <div class="gabby-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/1ogSWm-QyjUtV7Cvr0CCmS3WVSVmltnG5=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1ogSWm-QyjUtV7Cvr0CCmS3WVSVmltnG5&sz=w2400';"
+            alt="The Gabby Dining Area"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- gab masters updated.jpeg -->
+        <div class="gabby-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/19GREte15rDBUqw0lZXObygjrt2HIH-N8=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=19GREte15rDBUqw0lZXObygjrt2HIH-N8&sz=w2400';"
+            alt="The Gabby Master Bedroom"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- gab 2nd bedroom.jpg -->
+        <div class="gabby-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/18FFMsTT-qPljblFlPhygdrLqGwZ3cz0T=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=18FFMsTT-qPljblFlPhygdrLqGwZ3cz0T&sz=w2400';"
+            alt="The Gabby Second Bedroom"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- gab bathroom.jpg -->
+        <div class="gabby-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/1KqjibeaXfR_AMIdGDNbF4WiYNWv56rGw=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1KqjibeaXfR_AMIdGDNbF4WiYNWv56rGw&sz=w2400';"
+            alt="The Gabby Bathroom"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent pointer-events-none"></div>
+
+        <!-- BOTTOM CAPTION & MINIMAL ARROW CONTROLS -->
+        <div class="absolute bottom-0 inset-x-0 p-7 sm:p-12 flex items-end justify-between gap-6">
+          <div id="gabbyInteriorCopyBox" class="hero-text-fade max-w-xl space-y-1.5">
+            <span id="gabbyInteriorTag" class="text-xs font-semibold uppercase tracking-[0.24em] text-[#e8b959] block">
+              The Gabby &bull; 01 / 05
+            </span>
+            <h3 id="gabbyInteriorTitle" class="font-serif-display text-3xl sm:text-5xl font-semibold text-white">
+              Living Room
+            </h3>
+            <p id="gabbyInteriorDesc" class="text-sm sm:text-base text-stone-200 font-light">
+              Welcoming ground-floor living space designed for comfortable everyday family moments.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2.5 shrink-0">
+            <button
+              type="button"
+              onclick="stepGabbyInteriorSlide(-1)"
+              aria-label="Previous Gabby room"
+              class="w-11 h-11 flex items-center justify-center bg-black/35 hover:bg-black/65 backdrop-blur-md border border-white/25 text-white transition cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l6-6m-6 6l6 6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              onclick="stepGabbyInteriorSlide(1)"
+              aria-label="Next Gabby room"
+              class="w-11 h-11 flex items-center justify-center bg-black/35 hover:bg-black/65 backdrop-blur-md border border-white/25 text-white transition cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3B: INTERIOR DESIGN INSPIRATION — THE FELICITY -->
+  <section id="interiors-felicity" class="py-24 sm:py-32 bg-[#faf8f4] border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-12 space-y-10 reveal-up">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#163324] block">
+          The Felicity &bull; Interior Design Ideas
+        </span>
+        <h2 class="font-serif-display text-4xl sm:text-6xl font-semibold text-[#171614] mt-2 leading-none">
+          How your spaces can look inside.
+        </h2>
+      </div>
+
+      <!-- FULL-WIDTH SQUARE SLIDESHOW WITH MINIMAL ARROWS -->
+      <div class="relative w-full h-[460px] sm:h-[620px] lg:h-[680px] overflow-hidden bg-stone-900">
+        <!-- fel living updated.jpeg -->
+        <div class="felicity-interior-slide is-active">
+          <img
+            src="https://lh3.googleusercontent.com/d/11CX5g3BNDMthy3pCPTm0LSPA9SLvw0fE=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=11CX5g3BNDMthy3pCPTm0LSPA9SLvw0fE&sz=w2400';"
+            alt="The Felicity Living Room"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- fel dining.jpg -->
+        <div class="felicity-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/1-5D2c4-53Scxozmy1TDE9KNn92PiV0ti=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1-5D2c4-53Scxozmy1TDE9KNn92PiV0ti&sz=w2400';"
+            alt="The Felicity Dining Room"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- fel masters.jpg -->
+        <div class="felicity-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/1xB2siSyBqSJvgGRGiWKcjuGWXejQ0F4w=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1xB2siSyBqSJvgGRGiWKcjuGWXejQ0F4w&sz=w2400';"
+            alt="The Felicity Master Bedroom"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- fel 2nd room.jpg -->
+        <div class="felicity-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/1hBy7dgG5Wguc-sHVhEY9RWzkH_frr9Eg=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1hBy7dgG5Wguc-sHVhEY9RWzkH_frr9Eg&sz=w2400';"
+            alt="The Felicity Second Bedroom"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <!-- fel bathroom.jpg -->
+        <div class="felicity-interior-slide">
+          <img
+            src="https://lh3.googleusercontent.com/d/1XmTyj-_IIajs1zA7XNS6PK9L6l9slc8i=s0"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1XmTyj-_IIajs1zA7XNS6PK9L6l9slc8i&sz=w2400';"
+            alt="The Felicity Bathroom"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent pointer-events-none"></div>
+
+        <!-- BOTTOM CAPTION & MINIMAL ARROW CONTROLS -->
+        <div class="absolute bottom-0 inset-x-0 p-7 sm:p-12 flex items-end justify-between gap-6">
+          <div id="felicityInteriorCopyBox" class="hero-text-fade max-w-xl space-y-1.5">
+            <span id="felicityInteriorTag" class="text-xs font-semibold uppercase tracking-[0.24em] text-[#e8b959] block">
+              The Felicity &bull; 01 / 05
+            </span>
+            <h3 id="felicityInteriorTitle" class="font-serif-display text-3xl sm:text-5xl font-semibold text-white">
+              Living Room
+            </h3>
+            <p id="felicityInteriorDesc" class="text-sm sm:text-base text-stone-200 font-light">
+              Wider single-attached living area designed for relaxed family gatherings.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2.5 shrink-0">
+            <button
+              type="button"
+              onclick="stepFelicityInteriorSlide(-1)"
+              aria-label="Previous Felicity room"
+              class="w-11 h-11 flex items-center justify-center bg-black/35 hover:bg-black/65 backdrop-blur-md border border-white/25 text-white transition cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l6-6m-6 6l6 6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              onclick="stepFelicityInteriorSlide(1)"
+              aria-label="Next Felicity room"
+              class="w-11 h-11 flex items-center justify-center bg-black/35 hover:bg-black/65 backdrop-blur-md border border-white/25 text-white transition cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: NEAREST LANDMARKS (CALAX & HOSPITAL FROM YOUR GDRIVE + SHOPPING & SCHOOL) -->
+  <section id="landmarks" class="pt-24 sm:pt-36 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-12 pb-16 reveal-up">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <div class="lg:col-span-8">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#163324] block">
+            Nearest Landmarks
+          </span>
+          <h2 class="font-serif-display text-4xl sm:text-6xl font-semibold text-[#171614] mt-2 leading-none">
+            Everything within easy reach.
+          </h2>
+        </div>
+        <p class="lg:col-span-4 text-sm sm:text-base text-stone-600 font-light">
+          Along Advincula Ave., Brgy. Alapan 2A, Imus, Cavite
+        </p>
+      </div>
+    </div>
+
+    <!-- EDGE-TO-EDGE PANORAMIC BANDS -->
+    <div class="w-full divide-y divide-white/15">
+      <!-- 01: CALAX & CAVITEX (Actual Google Drive pic: calax.jpg) -->
+      <div class="group relative h-[360px] sm:h-[440px] w-full overflow-hidden bg-stone-900">
+        <img
+          src="https://lh3.googleusercontent.com/d/1OM4HFdHtu74HXhfJXk_WcVEazMFtE0fd=s0"
+          onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1OM4HFdHtu74HXhfJXk_WcVEazMFtE0fd&sz=w2400';"
+          alt="CALAX and CAVITEX"
+          class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0d1c14]/90 via-[#0d1c14]/45 to-transparent"></div>
+        <div class="absolute inset-0 max-w-7xl mx-auto px-5 sm:px-12 flex flex-col justify-center">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#e8b959]">01 &bull; Expressways</span>
+          <h3 class="font-serif-display text-4xl sm:text-5xl font-semibold text-white mt-1.5">CALAX &amp; CAVITEX</h3>
+          <p class="text-sm sm:text-base text-stone-200 font-light mt-2 max-w-md">Minutes away via Open Canal &amp; Centennial Rd. for smoother daily commutes.</p>
+        </div>
+      </div>
+
+      <!-- 02: THE SQUARE & PUREGOLD -->
+      <div class="group relative h-[360px] sm:h-[440px] w-full overflow-hidden bg-stone-900">
+        <img
+          src="https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=2000&q=85"
+          alt="Shopping mall"
+          class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0d1c14]/90 via-[#0d1c14]/45 to-transparent"></div>
+        <div class="absolute inset-0 max-w-7xl mx-auto px-5 sm:px-12 flex flex-col justify-center">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#e8b959]">02 &bull; Shopping</span>
+          <h3 class="font-serif-display text-4xl sm:text-5xl font-semibold text-white mt-1.5">The Square &amp; Puregold</h3>
+          <p class="text-sm sm:text-base text-stone-200 font-light mt-2 max-w-md">Minutes from Lancaster Square, Puregold, SM &amp; Robinsons Imus.</p>
+        </div>
+      </div>
+
+      <!-- 03: MEDICAL CENTER IMUS (Actual Google Drive pic: medical.jpg) -->
+      <div class="group relative h-[360px] sm:h-[440px] w-full overflow-hidden bg-stone-900">
+        <img
+          src="https://lh3.googleusercontent.com/d/1CTun28h9SwdhVj_SklaU8cgHSOQVOMo8=s0"
+          onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1CTun28h9SwdhVj_SklaU8cgHSOQVOMo8&sz=w2400';"
+          alt="Medical Center Imus"
+          class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0d1c14]/90 via-[#0d1c14]/45 to-transparent"></div>
+        <div class="absolute inset-0 max-w-7xl mx-auto px-5 sm:px-12 flex flex-col justify-center">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#e8b959]">03 &bull; Healthcare</span>
+          <h3 class="font-serif-display text-4xl sm:text-5xl font-semibold text-white mt-1.5">Medical Center Imus</h3>
+          <p class="text-sm sm:text-base text-stone-200 font-light mt-2 max-w-md">Close to Medical Center Imus, Imus Doctors Hospital, and nearby clinics.</p>
+        </div>
+      </div>
+
+      <!-- 04: ST. EDWARD & IMUS SCHOOLS -->
+      <div class="group relative h-[360px] sm:h-[440px] w-full overflow-hidden bg-stone-900">
+        <img
+          src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=2000&q=85"
+          alt="School campus"
+          class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0d1c14]/90 via-[#0d1c14]/45 to-transparent"></div>
+        <div class="absolute inset-0 max-w-7xl mx-auto px-5 sm:px-12 flex flex-col justify-center">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#e8b959]">04 &bull; Education</span>
+          <h3 class="font-serif-display text-4xl sm:text-5xl font-semibold text-white mt-1.5">St. Edward &amp; Imus Schools</h3>
+          <p class="text-sm sm:text-base text-stone-200 font-light mt-2 max-w-md">Close to St. Edward School and nearby Alapan schools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: BUYER STEPS & CLEAN INQUIRY -->
+  <section id="inquire" class="py-24 sm:py-36 bg-[#faf8f4]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-12 space-y-20 reveal-up">
+
+      <!-- 3-STEP BUYER JOURNEY STRIP -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 border-b border-stone-200 pb-14">
+        <div class="space-y-2">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#9b6d2c]">Step 01</span>
+          <h3 class="font-serif-display text-2xl sm:text-3xl font-semibold text-[#171614]">Request Sample Computation</h3>
+          <p class="text-sm text-stone-600 font-light leading-relaxed">
+            Receive the latest price list and monthly amortization guide via Pag-IBIG or bank financing.
+          </p>
+        </div>
+        <div class="space-y-2">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#163324]">Step 02</span>
+          <h3 class="font-serif-display text-2xl sm:text-3xl font-semibold text-[#171614]">Schedule a Site Tripping</h3>
+          <p class="text-sm text-stone-600 font-light leading-relaxed">
+            Visit Monte Royale along Advincula Ave., Alapan 2A, Imus to view the neighborhood and model units in person.
+          </p>
+        </div>
+        <div class="space-y-2">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-[#9b6d2c]">Step 03</span>
+          <h3 class="font-serif-display text-2xl sm:text-3xl font-semibold text-[#171614]">Reserve Your Preferred Lot</h3>
+          <p class="text-sm text-stone-600 font-light leading-relaxed">
+            Lock in your chosen inner, end, or corner lot with our sales representative's step-by-step assistance.
+          </p>
+        </div>
+      </div>
+
+      <!-- INQUIRY SPLIT -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-[#9b6d2c] block">
+            Inquire Now
+          </span>
+          <h2 class="font-serif-display text-4xl sm:text-5xl font-semibold text-[#171614] leading-tight">
+            Get the latest price list &amp; computation.
+          </h2>
+          <p class="text-base text-stone-600 font-light leading-relaxed">
+            Leave your contact details and we'll send you the updated info for The Gabby and The Felicity.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="inquiryForm" class="space-y-5 bg-white p-8 sm:p-12 border border-stone-200/80">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="fullName" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 mb-1.5">Full Name</label>
+                <input id="fullName" type="text" required placeholder="e.g. Marco Reyes" class="w-full px-4 py-3.5 bg-[#faf8f4] border border-stone-200 focus:outline-none focus:border-[#0f1f17] text-sm transition" />
+              </div>
+              <div>
+                <label for="preferredModel" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 mb-1.5">Model</label>
+                <select id="preferredModel" class="w-full px-4 py-3.5 bg-[#faf8f4] border border-stone-200 focus:outline-none focus:border-[#0f1f17] text-sm transition">
+                  <option value="Both Gabby & Felicity">Both Gabby &amp; Felicity</option>
+                  <option value="The Gabby">The Gabby (Townhouse)</option>
+                  <option value="The Felicity">The Felicity (Single-Attached)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="phone" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 mb-1.5">Mobile / Viber</label>
+                <input id="phone" type="tel" required placeholder="09XX XXX XXXX" class="w-full px-4 py-3.5 bg-[#faf8f4] border border-stone-200 focus:outline-none focus:border-[#0f1f17] text-sm transition" />
+              </div>
+              <div>
+                <label for="email" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 mb-1.5">Email Address</label>
+                <input id="email" type="email" required placeholder="you@email.com" class="w-full px-4 py-3.5 bg-[#faf8f4] border border-stone-200 focus:outline-none focus:border-[#0f1f17] text-sm transition" />
+              </div>
+            </div>
+
+            <div>
+              <label for="notes" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 mb-1.5">Message (Optional)</label>
+              <textarea id="notes" rows="2" placeholder="e.g. Weekend site viewing or Pag-IBIG computation" class="w-full px-4 py-3.5 bg-[#faf8f4] border border-stone-200 focus:outline-none focus:border-[#0f1f17] text-sm transition"></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="w-full py-4 px-6 bg-[#0f1f17] hover:bg-[#1a3527] text-[#f6ebd4] font-medium text-sm tracking-wide transition cursor-pointer">
+              Send Inquiry
+            </button>
+
+            <p id="formFeedback" class="hidden text-sm font-medium text-[#163324] bg-[#eef5f0] px-4 py-3.5 text-center"></p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0f1f17] text-stone-300 py-16 px-5 text-center">
+    <p class="font-serif-display text-3xl tracking-[0.1em] uppercase text-white">MONTE ROYALE</p>
+    <p class="text-[11px] tracking-[0.32em] uppercase text-[#e8b959] mt-1.5">Alapan 2A, Imus, Cavite</p>
+    <p class="text-xs text-stone-400 font-light max-w-xl mx-auto mt-5">
+      Details, prices, availability, and floor plans are indicative and subject to confirmation by an authorized sales representative.
+    </p>
+  </footer>
+
+  <script>
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxJoxYftY7xqvs0j9AWNZFFjQxnnRLV3VG-vppyRZmklOvY3OOy9nEhKfVXoaceY1RSkw/exec";
+
+    // Thin top scroll progress indicator
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById("scrollProgress").style.width = `${progress}%`;
+    }, { passive: true });
+
+    // Clean architectural scroll-reveal observer
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal-up").forEach((el) => revealObserver.observe(el));
+
+    // Full-screen hero cross-fade slideshow (5s interval)
+    const HERO_COPY = [
+      {
+        count: "01 / 04 • Easy Mornings",
+        title: "Mornings feel lighter when your family isn't rushing.",
+        desc: "Right along Advincula Avenue—minutes from CALAX, schools, and daily essentials so you spend less time in traffic and more time at home."
+      },
+      {
+        count: "02 / 04 • Safe Outdoors",
+        title: "Room for kids to play and grow safely.",
+        desc: "Give your kids a welcoming neighborhood in Brgy. Alapan 2A, Imus where they can enjoy active afternoons outdoors."
+      },
+      {
+        count: "03 / 04 • Warm Community",
+        title: "Friendly neighbors and a convenient address.",
+        desc: "Everything your family needs is just minutes away along Advincula Avenue."
+      },
+      {
+        count: "04 / 04 • Your Own Home",
+        title: "Come home to a place that's truly yours.",
+        desc: "Thoughtfully designed 2-storey homes built for your family's next chapter."
+      }
+    ];
+
+    const heroSlides = document.querySelectorAll(".hero-slide");
+    const heroBars = document.querySelectorAll(".hero-bar");
+    const heroCopyBox = document.getElementById("heroCopyBox");
+    const heroSlideCount = document.getElementById("heroSlideCount");
+    const heroTitle = document.getElementById("heroTitle");
+    const heroDesc = document.getElementById("heroDesc");
+    let heroIdx = 0;
+
+    setInterval(() => {
+      heroSlides[heroIdx].classList.remove("is-active");
+      heroIdx = (heroIdx + 1) % heroSlides.length;
+      heroSlides[heroIdx].classList.add("is-active");
+
+      heroBars.forEach((bar, i) => {
+        bar.className = i === heroIdx
+          ? "hero-bar h-[2px] flex-1 bg-[#e8b959] transition-all duration-500"
+          : "hero-bar h-[2px] flex-1 bg-white/25 transition-all duration-500";
+      });
+
+      heroCopyBox.classList.add("is-fading");
+      setTimeout(() => {
+        heroSlideCount.textContent = HERO_COPY[heroIdx].count;
+        heroTitle.textContent = HERO_COPY[heroIdx].title;
+        heroDesc.textContent = HERO_COPY[heroIdx].desc;
+        heroCopyBox.classList.remove("is-fading");
+      }, 450);
+    }, 5000);
+
+    // Smooth cross-fade auto-slide for The Gabby & The Felicity (Exterior <-> Floor Plan)
+    function startModelAutoSlide(containerId, intervalMs) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      const slides = container.querySelectorAll(".model-slide");
+      if (slides.length <= 1) return;
+      let idx = 0;
+      setInterval(() => {
+        slides[idx].classList.remove("is-active");
+        idx = (idx + 1) % slides.length;
+        slides[idx].classList.add("is-active");
+      }, intervalMs);
+    }
+
+    startModelAutoSlide("gabbySlider", 4200);
+    startModelAutoSlide("felicitySlider", 4700);
+
+    // THE GABBY — Interior Slideshow Controls (5 rooms)
+    const GABBY_INTERIOR_COPY = [
+      {
+        tag: "The Gabby • 01 / 05",
+        title: "Living Room",
+        desc: "Welcoming ground-floor living space designed for comfortable everyday family moments."
+      },
+      {
+        tag: "The Gabby • 02 / 05",
+        title: "Dining Area",
+        desc: "Cozy family dining space seamlessly connected to the living and kitchen areas."
+      },
+      {
+        tag: "The Gabby • 03 / 05",
+        title: "Master Bedroom",
+        desc: "Cozy upstairs master bedroom designed for quiet, restful nights."
+      },
+      {
+        tag: "The Gabby • 04 / 05",
+        title: "2nd Bedroom",
+        desc: "Versatile second bedroom ideal for kids, guests, or a home study."
+      },
+      {
+        tag: "The Gabby • 05 / 05",
+        title: "Bathroom",
+        desc: "Modern, easy-to-maintain toilet and bath with clean fixtures."
+      }
+    ];
+
+    const gabbyInteriorSlides = document.querySelectorAll(".gabby-interior-slide");
+    const gabbyInteriorCopyBox = document.getElementById("gabbyInteriorCopyBox");
+    const gabbyInteriorTag = document.getElementById("gabbyInteriorTag");
+    const gabbyInteriorTitle = document.getElementById("gabbyInteriorTitle");
+    const gabbyInteriorDesc = document.getElementById("gabbyInteriorDesc");
+    let gabbyInteriorIdx = 0;
+
+    function setGabbyInteriorSlide(newIdx) {
+      gabbyInteriorSlides[gabbyInteriorIdx].classList.remove("is-active");
+      gabbyInteriorIdx = (newIdx + gabbyInteriorSlides.length) % gabbyInteriorSlides.length;
+      gabbyInteriorSlides[gabbyInteriorIdx].classList.add("is-active");
+
+      gabbyInteriorCopyBox.classList.add("is-fading");
+      setTimeout(() => {
+        gabbyInteriorTag.textContent = GABBY_INTERIOR_COPY[gabbyInteriorIdx].tag;
+        gabbyInteriorTitle.textContent = GABBY_INTERIOR_COPY[gabbyInteriorIdx].title;
+        gabbyInteriorDesc.textContent = GABBY_INTERIOR_COPY[gabbyInteriorIdx].desc;
+        gabbyInteriorCopyBox.classList.remove("is-fading");
+      }, 220);
+    }
+
+    function stepGabbyInteriorSlide(delta) {
+      setGabbyInteriorSlide(gabbyInteriorIdx + delta);
+    }
+
+    // THE FELICITY — Interior Slideshow Controls (5 rooms)
+    const FELICITY_INTERIOR_COPY = [
+      {
+        tag: "The Felicity • 01 / 05",
+        title: "Living Room",
+        desc: "Wider single-attached living area designed for relaxed family gatherings."
+      },
+      {
+        tag: "The Felicity • 02 / 05",
+        title: "Dining Room",
+        desc: "Dedicated family dining space connected seamlessly to the kitchen and living area."
+      },
+      {
+        tag: "The Felicity • 03 / 05",
+        title: "Master Bedroom",
+        desc: "Spacious upstairs master suite with private balcony access."
+      },
+      {
+        tag: "The Felicity • 04 / 05",
+        title: "2nd Bedroom",
+        desc: "Bright secondary bedroom suited for growing kids or a quiet home office."
+      },
+      {
+        tag: "The Felicity • 05 / 05",
+        title: "Bathroom",
+        desc: "Clean, well-ventilated toilet and bath with contemporary finishes."
+      }
+    ];
+
+    const felicityInteriorSlides = document.querySelectorAll(".felicity-interior-slide");
+    const felicityInteriorCopyBox = document.getElementById("felicityInteriorCopyBox");
+    const felicityInteriorTag = document.getElementById("felicityInteriorTag");
+    const felicityInteriorTitle = document.getElementById("felicityInteriorTitle");
+    const felicityInteriorDesc = document.getElementById("felicityInteriorDesc");
+    let felicityInteriorIdx = 0;
+
+    function setFelicityInteriorSlide(newIdx) {
+      felicityInteriorSlides[felicityInteriorIdx].classList.remove("is-active");
+      felicityInteriorIdx = (newIdx + felicityInteriorSlides.length) % felicityInteriorSlides.length;
+      felicityInteriorSlides[felicityInteriorIdx].classList.add("is-active");
+
+      felicityInteriorCopyBox.classList.add("is-fading");
+      setTimeout(() => {
+        felicityInteriorTag.textContent = FELICITY_INTERIOR_COPY[felicityInteriorIdx].tag;
+        felicityInteriorTitle.textContent = FELICITY_INTERIOR_COPY[felicityInteriorIdx].title;
+        felicityInteriorDesc.textContent = FELICITY_INTERIOR_COPY[felicityInteriorIdx].desc;
+        felicityInteriorCopyBox.classList.remove("is-fading");
+      }, 220);
+    }
+
+    function stepFelicityInteriorSlide(delta) {
+      setFelicityInteriorSlide(felicityInteriorIdx + delta);
+    }
+
+    // Form submission
+    document.getElementById("inquiryForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const fullName = document.getElementById("fullName").value.trim();
+      const preferredModel = document.getElementById("preferredModel").value;
+      const phone = document.getElementById("phone").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const notes = document.getElementById("notes").value.trim();
+      const feedback = document.getElementById("formFeedback");
+      const btn = document.getElementById("submitBtn");
+
+      btn.disabled = true;
+      btn.textContent = "Sending...";
+      feedback.classList.add("hidden");
+
+      try {
+        await fetch(APPS_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({
+            fullName,
+            phone,
+            email,
+            notes: `[Model: ${preferredModel}] ${notes}`.trim(),
+            project: "Monte Royale - Alapan 2A, Imus"
+          })
+        });
+
+        feedback.textContent = `Thanks, ${fullName}! We received your inquiry for ${preferredModel} and will reach out to ${phone} / ${email} soon.`;
+        feedback.classList.remove("hidden");
+        e.target.reset();
+      } catch (err) {
+        feedback.textContent = "Something went wrong while sending. Please try again.";
+        feedback.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Send Inquiry";
+      }
+    });
+  </script>
+</body>
+</html>
